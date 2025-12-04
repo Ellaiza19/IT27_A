@@ -1,0 +1,96 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f6ff;
+    margin: 25px;
+    padding: 0;
+}
+
+.dashboard {
+    width: 90%;
+    max-width: 800px;
+    margin: 50px auto;
+    text-align: center;
+    background: rgb(171, 217, 230);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+
+button {
+    padding: 10px 20px;
+    margin: 10px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: none;
+    background: #1a73e8;
+    color: white;
+    cursor: pointer;
+
+}
+
+button:hover {
+    background: #155bb5;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 12px;
+    border-bottom: 1px solid #61a9d6;
+    text-align: center;
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px;
+}
+
+button.present-btn {
+    background: #34a853;
+}
+
+button.absent-btn {
+    background: #ea4335;
+}
+
+.status-present {
+    color: green;
+    font-weight: bold;
+}
+
+.status-absent {
+    color: red;
+    font-weight: bold;
+}
+h1 {
+    font-family: "Georgia", serif;  
+}
+.back-button-container {
+    display: flex;
+    justify-content: flex-end; 
+    margin-top: 20px;         
+}
+
+.back-button-container button {
+    padding: 10px 20px;
+    background: #155bb5;; 
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.back-button-container button:hover {
+    background: #155bb5;; 
+}
+#saveBtn {
+    background-color: #1a73e8; /* Blue */
+    color: white;
+}
+
+#saveBtn:hover {
+    background-color: #155bb5;
+
+}
+

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Attendance System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- WELCOME DASHBOARD -->
+    <div id="welcomeDashboard" class="dashboard">
+        <h1>Welcome to the Student Attendance System</h1>
+        <button onclick="enterAttendance()">Proceed</button>
+        <button onclick="exitSystem()">Exit</button>
+    </div>
+
+    <!-- ATTENDANCE DASHBOARD -->
+    <div id="attendanceDashboard" class="dashboard" style="display:none;">
+        <h1>Student Attendance</h1>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Status</th>
+                    <th>Present</th>
+                    <th>Absent</th>
+                </tr>
+            </thead>
+            <tbody id="studentTable"></tbody>
+        </table>
+
+     <!-- Button container -->
+    <div class="dashboard-buttons">
+        <button id="saveBtn" onclick="saveAttendance()">Save</button>
+        <button id="backBtn" onclick="backToWelcome()">Back</button>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
